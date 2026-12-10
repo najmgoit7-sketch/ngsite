@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>patricknos – الصفحة الرئيسية</title>
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: linear-gradient(135deg, #0a0a0a, #1a1a2e, #16213e);
+      color: #e0e0e0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: radial-gradient(circle at 20% 50%, rgba(120,119,198,.1), transparent 50%),
+                  radial-gradient(circle at 80% 20%, rgba(255,119,198,.1), transparent 50%),
+                  radial-gradient(circle at 40% 80%, rgba(120,219,226,.1), transparent 50%);
+      pointer-events: none;
+      z-index: -1;
+    }
+    .profile { text-align: center; padding: 50px 20px; position: relative; }
+    .profile::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 50%;
+      transform: translateX(-50%);
+      width: 300px; height: 300px;
+      background: radial-gradient(circle, rgba(120,119,198,.2), transparent 70%);
+      border-radius: 50%;
+      z-index: -1;
+      animation: pulse 4s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%,100% { transform: translateX(-50%) scale(1); opacity: .3; }
+      50% { transform: translateX(-50%) scale(1.1); opacity: .5; }
+    }
+    .profile img {
+      width: 140px; height: 140px; border-radius: 50%;
+      border: 4px solid rgba(255,255,255,.1);
+      object-fit: cover;
+      box-shadow: 0 20px 40px rgba(0,0,0,.4),
+                  0 0 30px rgba(120,119,198,.3);
+      transition: .3s ease;
+    }
+    .profile img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 25px 50px rgba(0,0,0,.5),
+                  0 0 40px rgba(120,119,198,.5);
+    }
+    .profile h1 {
+      margin: 20px 0 10px;
+      font-size: 2.5em;
+      font-weight: 700;
+      background: linear-gradient(45deg, #fff, #7877c6, #ff77c6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 20px rgba(120,119,198,.3);
+    }
+    .profile p { font-size: 1.2em; color: #b0b0b0; }
+    nav.links {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      padding: 30px 20px;
+      max-width: 400px;
+      margin: 0 auto;
+    }
+    nav.links a {
+      width: 100%; display: flex; align-items: center; justify-content: center;
+      background: rgba(255,255,255,.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,.1);
+      color: #fff; text-decoration: none;
+      padding: 16px 25px; border-radius: 15px;
+      font-size: 1.1em; font-weight: 500;
+      position: relative; overflow: hidden;
+      transition: .3s ease;
+    }
+    nav.links a:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(120,119,198,.3);
+      background: rgba(255,255,255,.12);
+      border-color: rgba(255,255,255,.2);
+    }
+    nav.links a .icon { margin: 0 10px; font-size: 1.3em; }
+    .youtube-section {
+      max-width: 500px;
+      width: 100%;
+      padding: 20px;
+      text-align: center;
+      margin: auto;
+    }
+    footer {
+      margin-top: 40px;
+      padding: 25px 10px;
+      background: #111;
+      text-align: center;
+      border-top: 1px solid #333;
+    }
+    footer p { color: #bbb; margin: 5px 0; }
+  </style>
+</head>
+<body>
+  <div class="profile">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwtB2FYwrLLpzxHrOx1vCn5U8W_rtUrNicCozV2lGv9FFD2or_60pDKMDHJAYq1BqZmwmWCVRn_elgkkr5O_CFc1ogplPIViKvuPI9uhtzP-S-wrkHlYxh1teZH_CVQALpbCmuF47i7lP5uu-bkhJ6QIvVorPaF9ziyL6A7bU0daFzPLqhxLDC9V3sUasp/s200/photo%20of%20%20profiel.jfif" alt="الصورة الشخصية">
+    <h1>NG</h1>
+    <p>مرحبا بكم! أنا NG 🙂</p>
+  </div>
+  <nav class="links">
+    <a href="https://www.facebook.com/najmeddine.gaoit" target="_blank" rel="nofollow noopener noreferrer">
+      <i class="fab fa-facebook icon"></i> FACEBOOK
+    </a>
+    <a href="https://www.youtube.com/@patricknos-24" target="_blank" rel="nofollow noopener noreferrer">
+      <i class="fab fa-youtube icon"></i> YOUTUBE
+    </a>
+    <a href="https://www.instagram.com/najmeddinegaoit" target="_blank" rel="nofollow noopener noreferrer">
+      <i class="fab fa-instagram icon"></i> INSTAGRAM
+    </a>
+    <a href="https://www.tiktok.com/@patricknos24" target="_blank" rel="nofollow noopener noreferrer">
+      <i class="fab fa-tiktok icon"></i> TIKTOK
+    </a>
+    <a href="https://kick.com/patricknos" target="_blank" rel="nofollow noopener noreferrer">
+      <i class="fas fa-bolt icon"></i> KICK
+    </a>
+    <a href="https://discord.com/users/1520449916193738902" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-discord icon"></i> DISCORD
+    </a>
+    <a href="https://x.com/GoitNajm28072?t=YonliybyY_I6lT5zmD-4Aw&amp;s=09" target="_blank" rel="nofollow noopener noreferrer">
+      <i class="fab fa-x-twitter icon"></i> X
+    </a>
+  </nav>
+  <section class="youtube-section">
+    <h2>أحدث فيديوهات اليوتيوب</h2>
+    <iframe title="أحدث فيديوهات يوتيوب" width="100%" height="250" style="border-radius:12px;border:none;"
+      src="https://www.youtube.com/embed/?listType=user_uploads&amp;list=patricknos-24"
+      allowfullscreen></iframe>
+  </section>
+  <footer>
+    <h3>التواصل</h3>
+    <p>Email: najmgoit7@gmail.com</p>
+    <p>Instagram: @najmeddinegaoit</p>
+    <p>Discord: patrick_000024</p>
+  </footer>
+</body>
+</html>
